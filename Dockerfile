@@ -7,7 +7,7 @@
 # ---- 0. Node runtime: pinned by tag AND digest ----
 # The digest guarantees we get exactly the image we reviewed, the tag keeps it
 # readable. Dependabot opens PRs to bump it. This stage has no pnpm.
-FROM node:24.22.3-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS node
+FROM node:24.23.0-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54 AS node
 ENV NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app
 
